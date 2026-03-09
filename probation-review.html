@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>转正述职答辩 - 杨可</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ===========================================
+   VIEWPORT FITTING: MANDATORY BASE STYLES
+   =========================================== */
+html, body { height: 100%; overflow-x: hidden; margin: 0; padding: 0; }
+html { scroll-snap-type: y mandatory; scroll-behavior: smooth; }
+
+.slide {
+    width: 100vw; height: 100vh; height: 100dvh;
+    overflow: hidden; scroll-snap-align: start;
+    display: flex; flex-direction: column; position: relative;
+}
+
+.slide-content {
+    flex: 1; display: flex; flex-direction: column; justify-content: center;
+    max-height: 100%; overflow: hidden; padding: var(--slide-padding);
+}
+
+img, .image-container { max-width: 100%; max-height: min(50vh, 400px); object-fit: contain; }
+
+@media (max-height: 700px) {
+    :root { --slide-padding: clamp(0.75rem, 3vw, 2rem) !important; --title-size: clamp(1.25rem, 4.5vw, 2.5rem) !important; --h2-size: clamp(1rem, 3vw, 1.75rem) !important; }
+}
+@media (max-height: 600px) {
+    :root { --slide-padding: clamp(0.5rem, 2.5vw, 1.5rem) !important; --title-size: clamp(1.1rem, 4vw, 2rem) !important; --body-size: clamp(0.7rem, 1.2vw, 0.95rem) !important; }
+    .nav-dots, .decorative { display: none; }
+}
+@media (max-height: 500px) {
+    :root { --slide-padding: clamp(0.4rem, 2vw, 1rem) !important; --title-size: clamp(1rem, 3.5vw, 1.5rem) !important; --body-size: clamp(0.65rem, 1vw, 0.85rem) !important; }
+}
+@media (max-width: 600px) { :root { --title-size: clamp(1.25rem, 7vw, 2.5rem) !important; } }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.2s !important; }
+    html { scroll-behavior: auto; }
+}
+
+/* ===========================================
+   THEME: TEAL VOLTAGE
+   =========================================== */
+:root {
+    --bg-primary: #0c0c0c;
+    --bg-secondary: #111111;
+    --bg-card: #1a1a1a;
+    --text-primary: #f0f0ec;
+    --text-secondary: rgba(240, 240, 236, 0.55);
+    --accent: #00d4aa;
+    --accent-dim: rgba(0, 212, 170, 0.15);
+    --accent-glow: rgba(0, 212, 170, 0.25);
+    --accent-secondary: #5eead4;
+    --warm: #f59e0b;
+
+    --font-display: 'Bricolage Grotesque', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --title-size: clamp(2.2rem, 5.5vw, 4.5rem);
+    --h2-size: clamp(1.4rem, 3.5vw, 2.8rem);
+    --h3-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    --body-size: clamp(0.78rem, 1.3vw, 1.05rem);
+    --small-size: clamp(0.68rem, 1vw, 0.85rem);
+
+    --slide-padding: clamp(1.5rem, 4vw, 4.5rem);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body { background: var(--bg-primary); color: var(--text-primary); font-family: var(--font-body); line-height: 1.5; }
+
+/* ===========================================
+   TYPOGRAPHY
+   =========================================== */
+h1 { font-family: var(--font-display); font-size: var(--title-size); font-weight: 800; line-height: 1.08; margin: 0; letter-spacing: -0.01em; }
+h2 { font-family: var(--font-display); font-size: var(--h2-size); font-weight: 700; line-height: 1.15; margin: 0; }
+h3 { font-family: var(--font-display); font-size: var(--h3-size); font-weight: 600; line-height: 1.25; margin: 0; color: var(--accent); }
+p, li { font-size: var(--body-size); line-height: 1.6; color: var(--text-secondary); margin: 0; }
+strong { color: var(--text-primary); font-weight: 700; }
+
+/* ===========================================
+   LAYOUTS
+   =========================================== */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 4vw, 4rem); align-items: center; width: 100%; max-width: 1300px; margin: 0 auto; }
+.grid-2.wide-left { grid-template-columns: 1.2fr 0.8fr; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 2rem); width: 100%; max-width: 1300px; margin: 0 auto; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(0.6rem, 1.5vw, 1.2rem); width: 100%; max-width: 1300px; margin: 0 auto; }
+.col-left, .col-right { display: flex; flex-direction: column; justify-content: center; gap: clamp(0.5rem, 1.2vw, 1rem); }
+@media (max-width: 900px) { .grid-2, .grid-2.wide-left, .grid-3, .grid-4, .profile-split { grid-template-columns: 1fr !important; } }
+
+/* ===========================================
+   BACKGROUNDS
+   =========================================== */
+.bg-mesh { position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at 15% 85%, rgba(0,212,170,0.08) 0%, transparent 50%), radial-gradient(ellipse at 85% 15%, rgba(94,234,212,0.05) 0%, transparent 50%), var(--bg-primary); }
+.bg-grid { position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px); background-size: clamp(30px, 5vw, 60px) clamp(30px, 5vw, 60px); }
+
+/* ===========================================
+   SLIDE NUMBER & TAG
+   =========================================== */
+.slide-number { position: absolute; top: var(--slide-padding); right: var(--slide-padding); font-family: var(--font-display); font-size: clamp(0.7rem, 1vw, 0.9rem); font-weight: 600; color: var(--accent); opacity: 0.5; letter-spacing: 2px; z-index: 1; }
+.tag { display: inline-block; background: var(--accent-dim); border: 1px solid rgba(0,212,170,0.3); color: var(--accent); padding: clamp(0.2rem, 0.5vw, 0.35rem) clamp(0.5rem, 1vw, 0.8rem); font-family: var(--font-body); font-weight: 600; font-size: var(--small-size); border-radius: 4px; letter-spacing: 0.5px; text-transform: uppercase; }
+
+/* ===========================================
+   SLIDE 2: PROFILE — SPLIT LAYOUT
+   Left = past experience (muted)
+   Right = Youdao current (accent, prominent)
+   =========================================== */
+.profile-split {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 0;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    height: min(80vh, 650px);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* LEFT: Past */
+.profile-past {
+    background: var(--bg-card);
+    padding: clamp(1.2rem, 2.5vh, 2rem) clamp(1.2rem, 2.5vw, 2rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(0.6rem, 1.5vh, 1.2rem);
+    border-right: 1px solid rgba(255,255,255,0.04);
+    position: relative;
+}
+
+.profile-past::after {
+    content: 'PAST';
+    position: absolute;
+    top: clamp(1rem, 2vh, 1.5rem);
+    right: clamp(1rem, 2vw, 1.5rem);
+    font-family: var(--font-display);
+    font-size: clamp(0.55rem, 0.8vw, 0.7rem);
+    color: rgba(255,255,255,0.12);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.profile-name-sm {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-weight: 800;
+}
+
+.profile-role-sm {
+    font-size: var(--small-size);
+    color: var(--accent);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 0.05rem;
+}
+
+.stats-compact {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.6rem, 1.2vw, 1.2rem);
+    flex-wrap: wrap;
+}
+
+.stat-chip {
+    display: flex;
+    align-items: baseline;
+    gap: clamp(0.2rem, 0.4vw, 0.4rem);
+}
+
+.stat-chip-num {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.stat-chip-label {
+    font-size: var(--small-size);
+    color: var(--text-secondary);
+}
+
+.stat-chip-divider {
+    width: 1px;
+    height: clamp(14px, 2vh, 22px);
+    background: rgba(255,255,255,0.1);
+}
+
+/* Company timeline */
+.company-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.6rem, 1.2vh, 1rem);
+    position: relative;
+    padding-left: clamp(0.8rem, 1.5vw, 1.2rem);
+}
+
+.company-timeline::before {
+    content: '';
+    position: absolute;
+    left: clamp(3px, 0.4vw, 5px);
+    top: clamp(4px, 0.6vh, 6px);
+    bottom: clamp(4px, 0.6vh, 6px);
+    width: 1px;
+    background: rgba(255,255,255,0.08);
+}
+
+.company-item {
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(0.5rem, 1vw, 0.8rem);
+    position: relative;
+}
+
+.company-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--bg-primary);
+    border: 2px solid rgba(255,255,255,0.2);
+    flex-shrink: 0;
+    margin-top: clamp(3px, 0.5vh, 5px);
+    position: relative;
+    left: calc(-1 * clamp(0.8rem, 1.5vw, 1.2rem));
+    margin-right: calc(-7px - clamp(0.3rem, 0.5vw, 0.4rem));
+}
+
+.company-name {
+    font-family: var(--font-display);
+    font-size: clamp(0.85rem, 1.3vw, 1.05rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.3;
+}
+
+.company-desc {
+    font-size: var(--small-size);
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.core-strength {
+    font-size: var(--small-size);
+    color: var(--accent-secondary);
+    font-weight: 500;
+    padding: clamp(0.4rem, 0.8vh, 0.6rem) clamp(0.6rem, 1.2vw, 1rem);
+    background: rgba(0,212,170,0.08);
+    border: 1px solid rgba(0,212,170,0.15);
+    border-radius: 6px;
+    line-height: 1.5;
+}
+
+/* RIGHT: Youdao Current */
+.profile-current {
+    background: linear-gradient(135deg, rgba(0,212,170,0.06) 0%, rgba(0,212,170,0.02) 100%);
+    border-left: 3px solid var(--accent);
+    padding: clamp(1.2rem, 2.5vh, 2rem) clamp(1.5rem, 3vw, 2.5rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(0.8rem, 1.8vh, 1.5rem);
+    position: relative;
+}
+
+.profile-current::after {
+    content: 'NOW';
+    position: absolute;
+    top: clamp(1rem, 2vh, 1.5rem);
+    right: clamp(1rem, 2vw, 1.5rem);
+    font-family: var(--font-display);
+    font-size: clamp(0.55rem, 0.8vw, 0.7rem);
+    color: var(--accent);
+    opacity: 0.4;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.youdao-header {
+    display: flex;
+    align-items: baseline;
+    gap: clamp(0.5rem, 1vw, 0.8rem);
+}
+
+.youdao-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 800;
+    color: var(--accent);
+}
+
+.youdao-months {
+    font-family: var(--font-display);
+    font-size: clamp(0.85rem, 1.3vw, 1.1rem);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.youdao-desc {
+    font-size: var(--body-size);
+    color: rgba(240,240,236,0.7);
+    line-height: 1.7;
+}
+
+.youdao-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.25rem, 0.6vh, 0.4rem);
+}
+
+.youdao-hl-item {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.4rem, 0.8vw, 0.6rem);
+    font-size: var(--body-size);
+    color: var(--text-primary);
+}
+
+.youdao-hl-icon {
+    color: var(--accent);
+    font-size: clamp(0.9rem, 1.3vw, 1.1rem);
+    flex-shrink: 0;
+}
+
+.youdao-fit {
+    background: rgba(0,212,170,0.1);
+    border: 1px solid rgba(0,212,170,0.2);
+    border-radius: 8px;
+    padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.8rem, 1.5vw, 1.2rem);
+}
+
+.youdao-fit p {
+    font-size: var(--body-size);
+    color: var(--accent-secondary);
+    font-weight: 500;
+}
+
+/* CTA Button */
+.cta-reveal {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(0.5rem, 1vw, 0.8rem);
+    background: var(--accent);
+    color: var(--bg-primary);
+    border: none;
+    padding: clamp(0.7rem, 1.2vh, 1rem) clamp(1.5rem, 3vw, 2.5rem);
+    border-radius: 8px;
+    font-family: var(--font-display);
+    font-size: clamp(0.9rem, 1.4vw, 1.15rem);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.3s var(--ease-out), box-shadow 0.3s;
+    box-shadow: 0 4px 25px rgba(0,212,170,0.3);
+    align-self: flex-start;
+}
+
+.cta-reveal:hover { transform: translateY(-2px); box-shadow: 0 8px 35px rgba(0,212,170,0.4); }
+.cta-arrow { font-size: clamp(1rem, 1.5vw, 1.3rem); transition: transform 0.3s var(--ease-out); }
+.cta-reveal:hover .cta-arrow { transform: translateX(4px); }
+
+/* ===========================================
+   KEYWORD OVERLAY — FULL-SCREEN CENTER STAGE
+   =========================================== */
+.keyword-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.keyword-overlay.open { pointer-events: auto; }
+
+.keyword-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    transition: all 0.5s var(--ease-out);
+}
+
+.keyword-overlay.open .keyword-backdrop {
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.keyword-center {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(1.5rem, 3vh, 2.5rem);
+    max-width: 1100px;
+    width: 90vw;
+}
+
+/* Title row */
+.keyword-title-row {
+    text-align: center;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.6s var(--ease-out);
+}
+
+.keyword-overlay.open .keyword-title-row {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.1s;
+}
+
+.keyword-main-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3.5vw, 2.8rem);
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: clamp(0.2rem, 0.5vh, 0.4rem);
+}
+
+.keyword-subtitle {
+    font-size: var(--body-size);
+    color: var(--text-secondary);
+}
+
+/* 3 keyword cards in a row */
+.keyword-cards-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(0.8rem, 1.5vw, 1.5rem);
+    width: 100%;
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .keyword-cards-row { grid-template-columns: 1fr; max-width: 400px; }
+}
+
+.keyword-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: clamp(1.2rem, 2.5vh, 2rem) clamp(1.2rem, 2.5vw, 2rem);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    /* Entry animation */
+    opacity: 0;
+    transform: scale(0.85) translateY(30px);
+    transition: all 0.6s var(--ease-out);
+}
+
+.keyword-overlay.open .keyword-card {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+}
+
+.keyword-overlay.open .keyword-card:nth-child(1) { transition-delay: 0.2s; }
+.keyword-overlay.open .keyword-card:nth-child(2) { transition-delay: 0.35s; }
+.keyword-overlay.open .keyword-card:nth-child(3) { transition-delay: 0.5s; }
+
+.keyword-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--accent);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.keyword-card:hover { border-color: rgba(0,212,170,0.3); }
+.keyword-card:hover::before { opacity: 1; }
+.keyword-card.active { border-color: rgba(0,212,170,0.3); background: rgba(0,212,170,0.05); }
+.keyword-card.active::before { opacity: 1; }
+
+.keyword-en-big {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 3.5vw, 3rem);
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: clamp(0.2rem, 0.5vh, 0.3rem);
+}
+
+.keyword-cn-label {
+    font-family: var(--font-body);
+    font-size: clamp(0.9rem, 1.4vw, 1.15rem);
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: clamp(0.3rem, 0.8vh, 0.5rem);
+}
+
+.keyword-detail {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s var(--ease-out), opacity 0.4s;
+    opacity: 0;
+}
+
+.keyword-card.active .keyword-detail {
+    max-height: clamp(80px, 15vh, 150px);
+    opacity: 1;
+}
+
+.keyword-detail p {
+    font-size: var(--small-size);
+    line-height: 1.6;
+    color: var(--accent-secondary);
+    padding-top: clamp(0.3rem, 0.6vh, 0.5rem);
+    border-top: 1px solid rgba(0,212,170,0.15);
+}
+
+/* Close button */
+.keyword-close-center {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s var(--ease-out);
+}
+
+.keyword-overlay.open .keyword-close-center {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.6s;
+}
+
+.keyword-close-btn {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: var(--text-secondary);
+    padding: clamp(0.4rem, 0.8vh, 0.6rem) clamp(1.2rem, 2.5vw, 2rem);
+    border-radius: 6px;
+    font-family: var(--font-body);
+    font-size: var(--small-size);
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    letter-spacing: 1px;
+}
+
+.keyword-close-btn:hover { background: rgba(255,255,255,0.15); color: var(--text-primary); }
+
+/* ===========================================
+   PROJECT CARDS, METRICS, HIGHLIGHTS, etc.
+   =========================================== */
+.project-hero { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: clamp(1rem, 2vh, 1.8rem) clamp(1rem, 2vw, 1.8rem); position: relative; overflow: hidden; }
+.project-hero::after { content: ''; position: absolute; top: 0; right: 0; width: clamp(60px, 10vw, 120px); height: clamp(60px, 10vh, 120px); background: radial-gradient(circle at top right, var(--accent-glow), transparent 70%); pointer-events: none; }
+.metric-row { display: flex; gap: clamp(1rem, 2vw, 2rem); margin-top: clamp(0.3rem, 0.8vh, 0.8rem); }
+.metric { display: flex; flex-direction: column; }
+.metric-value { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 800; color: var(--accent); line-height: 1; }
+.metric-label { font-size: var(--small-size); color: var(--text-secondary); margin-top: 0.2rem; }
+.metric-divider { width: 1px; background: rgba(255,255,255,0.1); align-self: stretch; }
+.highlight-box { background: var(--accent-dim); border: 1px solid rgba(0,212,170,0.2); border-radius: 8px; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.8rem, 1.5vw, 1.2rem); }
+.highlight-box p { color: rgba(240,240,236,0.75); font-size: var(--small-size); }
+
+/* SOP Cards */
+.sop-card { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: clamp(0.8rem, 1.5vh, 1.3rem) clamp(0.8rem, 1.5vw, 1.3rem); transition: border-color 0.3s, transform 0.3s var(--ease-out); display: flex; flex-direction: column; gap: clamp(0.3rem, 0.8vh, 0.6rem); }
+.sop-card:hover { border-color: rgba(0,212,170,0.2); transform: translateY(-2px); }
+.sop-icon { font-size: clamp(1.2rem, 2.5vw, 1.6rem); line-height: 1; }
+.sop-card h3 { font-size: clamp(0.85rem, 1.4vw, 1.1rem); }
+.sop-card p { font-size: var(--small-size); }
+.sop-card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: clamp(0.1rem, 0.3vh, 0.2rem); }
+.sop-card ul li { font-size: var(--small-size); color: var(--text-secondary); padding-left: 1rem; position: relative; }
+.sop-card ul li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-size: var(--small-size); }
+
+/* Image Placeholder */
+.img-placeholder { width: 100%; height: clamp(120px, 25vh, 300px); background: rgba(255,255,255,0.03); border: 1px dashed rgba(255,255,255,0.12); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.2); font-family: var(--font-body); font-size: var(--small-size); text-transform: uppercase; letter-spacing: 1px; }
+
+/* ===========================================
+   ANIMATIONS
+   =========================================== */
+.reveal { opacity: 0; transform: translateY(25px); transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out); }
+.slide.visible .reveal { opacity: 1; transform: translateY(0); }
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+
+/* Nav / Edit / Closing */
+.nav-dots { position: fixed; right: clamp(1rem, 2vw, 2rem); top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: clamp(0.5rem, 1vh, 0.8rem); z-index: 100; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.15); cursor: pointer; transition: background 0.3s, transform 0.3s; border: none; padding: 0; }
+.dot.active { background: var(--accent); transform: scale(1.3); }
+.dot:hover { background: rgba(255,255,255,0.4); }
+
+.edit-hotzone { position: fixed; top: 0; left: 0; width: 80px; height: 80px; z-index: 10000; cursor: pointer; }
+.edit-toggle { position: fixed; top: clamp(12px, 2vw, 20px); left: clamp(12px, 2vw, 20px); background: var(--accent); border: none; width: 36px; height: 36px; border-radius: 50%; color: var(--bg-primary); font-size: 1rem; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.3s, transform 0.3s; z-index: 10001; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,212,170,0.3); }
+.edit-toggle.show, .edit-toggle.active { opacity: 1; pointer-events: auto; }
+.editable { outline: none; border-bottom: 1px dashed transparent; transition: border-color 0.3s; }
+.editing .editable { border-bottom-color: rgba(0,212,170,0.3); cursor: text; }
+.save-indicator { position: fixed; bottom: 20px; right: 20px; background: rgba(0,212,170,0.15); border: 1px solid rgba(0,212,170,0.3); color: var(--accent); padding: 0.4rem 1rem; border-radius: 4px; font-size: var(--small-size); opacity: 0; transition: opacity 0.3s; pointer-events: none; z-index: 1000; }
+.closing-accent { width: clamp(40px, 8vw, 80px); height: 3px; background: var(--accent); margin: 0 auto clamp(0.8rem, 2vh, 1.5rem); }
+
+/* ===========================================
+   GALLERY LIGHTBOX
+   =========================================== */
+.gallery-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 6000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s var(--ease-out);
+}
+
+.gallery-overlay.open {
+    pointer-events: auto;
+    opacity: 1;
+}
+
+.gallery-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    transition: all 0.5s var(--ease-out);
+}
+
+.gallery-overlay.open .gallery-backdrop {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.gallery-stage {
+    position: relative;
+    z-index: 1;
+    width: 90vw;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(1rem, 2.5vh, 2rem);
+}
+
+/* Main display frame */
+.gallery-frame {
+    position: relative;
+    width: 100%;
+    max-height: 65vh;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 25px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(0,212,170,0.1);
+    background: var(--bg-card);
+    transform: scale(0.9) translateY(20px);
+    transition: transform 0.5s var(--ease-out);
+}
+
+.gallery-overlay.open .gallery-frame {
+    transform: scale(1) translateY(0);
+}
+
+.gallery-frame img {
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+    display: block;
+}
+
+.gallery-frame-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: clamp(0.5rem, 1vh, 0.8rem) clamp(0.8rem, 1.5vw, 1.2rem);
+    background: linear-gradient(rgba(0,0,0,0.6), transparent);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gallery-frame-title {
+    font-family: var(--font-display);
+    font-size: clamp(0.85rem, 1.3vw, 1.1rem);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.gallery-frame-counter {
+    font-family: var(--font-display);
+    font-size: clamp(0.7rem, 1vw, 0.85rem);
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* Thumbnail strip */
+.gallery-thumbs {
+    display: flex;
+    gap: clamp(0.5rem, 1vw, 0.8rem);
+    transform: translateY(15px);
+    opacity: 0;
+    transition: all 0.5s var(--ease-out) 0.15s;
+}
+
+.gallery-overlay.open .gallery-thumbs {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.gallery-thumb {
+    width: clamp(70px, 10vw, 120px);
+    height: clamp(45px, 6vh, 75px);
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: border-color 0.3s, transform 0.3s var(--ease-out), box-shadow 0.3s;
+    opacity: 0.5;
+    position: relative;
+}
+
+.gallery-thumb:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.gallery-thumb.active {
+    border-color: var(--accent);
+    opacity: 1;
+    box-shadow: 0 4px 20px rgba(0,212,170,0.3);
+    transform: translateY(-3px);
+}
+
+.gallery-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Nav arrows */
+.gallery-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: clamp(36px, 4vw, 48px);
+    height: clamp(36px, 4vw, 48px);
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(0,0,0,0.5);
+    color: var(--text-primary);
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s, border-color 0.3s, transform 0.3s var(--ease-out);
+    z-index: 2;
+    backdrop-filter: blur(8px);
+}
+
+.gallery-nav:hover {
+    background: rgba(0,212,170,0.15);
+    border-color: rgba(0,212,170,0.4);
+}
+
+.gallery-nav.prev { left: clamp(-18px, -2vw, -24px); }
+.gallery-nav.next { right: clamp(-18px, -2vw, -24px); }
+
+.gallery-close {
+    position: absolute;
+    top: clamp(12px, 2vh, 20px);
+    right: clamp(12px, 2vw, 20px);
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: var(--text-secondary);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s, color 0.3s;
+    z-index: 10;
+}
+
+.gallery-close:hover { background: rgba(255,255,255,0.15); color: var(--text-primary); }
+</style>
+</head>
+<body>
+
+<!-- Edit / Nav -->
+<div class="edit-hotzone"></div>
+<button class="edit-toggle" id="editToggle" title="Edit mode (E)">✎</button>
+<div class="save-indicator" id="saveIndicator">已保存</div>
+<nav class="nav-dots" id="navDots"></nav>
+
+<!-- ===========================================
+     KEYWORD OVERLAY — Full-screen Center Stage
+     =========================================== -->
+<div class="keyword-overlay" id="keywordOverlay">
+    <div class="keyword-backdrop" id="keywordBackdrop"></div>
+    <div class="keyword-center">
+        <div class="keyword-title-row">
+            <div class="keyword-main-title">Product Keywords</div>
+        </div>
+        <div class="keyword-cards-row">
+            <div class="keyword-card" onclick="toggleKeyword(this)" id="keywordSharp">
+                <div class="keyword-en-big">Sharp</div>
+                <div class="keyword-cn-label">思考要犀利</div>
+                <div class="keyword-detail">
+                    <p class="editable" data-key="s2-sharp"> 1.抓核心矛盾：把 80% 的时间花在 20% 的关键逻辑上。<br>2.以简驭繁：把产品做简单才是最高门槛，拒绝堆砌功能。</p>
+                </div>
+            </div>
+            <div class="keyword-card" onclick="toggleKeyword(this)">
+                <div class="keyword-en-big">Swift</div>
+                <div class="keyword-cn-label">迭代要敏捷</div>
+                <div class="keyword-detail">
+                    <p class="editable" data-key="s2-swift">思考要深，执行要快，迭代要敏捷。<br>高效决策、避免纠结、拒绝陷入细节。</p>
+                </div>
+            </div>
+            <div class="keyword-card" onclick="toggleKeyword(this)">
+                <div class="keyword-en-big">Sensitive</div>
+                <div class="keyword-cn-label">敏感且高度热爱</div>
+                <div class="keyword-detail">
+                    <p class="editable" data-key="s2-sensitive">对 AI 产品保持高度好奇心。<br>紧跟趋势，用最新一线认知反哺产品判断。</p>
+                </div>
+            </div>
+        </div>
+        <div class="keyword-close-center">
+            <button class="keyword-close-btn" id="keywordClose">continue</button>
+        </div>
+    </div>
+</div>
+
+<!-- ===========================================
+     SLIDE 1: COVER
+     =========================================== -->
+<section class="slide" id="slide-1">
+    <div class="bg-mesh"></div>
+    <div class="bg-grid"></div>
+    <div class="slide-number">01 / 08</div>
+    <div class="slide-content" style="align-items: center; text-align: center;">
+        <h1 class="reveal" style="font-size: clamp(2.5rem, 6vw, 5rem); margin-bottom: clamp(0.8rem, 2vh, 1.5rem);">转正述职答辩</h1>
+        <div class="reveal delay-1" style="display: flex; align-items: center; gap: clamp(0.8rem, 2vw, 1.5rem); margin-bottom: clamp(0.5rem, 1.5vh, 1rem);">
+            <span style="font-family: var(--font-display); font-size: var(--h2-size); font-weight: 700; color: var(--text-primary);">杨可</span>
+            <span style="width: 1px; height: clamp(16px, 2.5vh, 28px); background: rgba(255,255,255,0.15);"></span>
+            <span style="font-size: var(--h3-size); color: var(--accent); font-weight: 600; letter-spacing: 1px;">词典产品组</span>
+        </div>
+        <p class="reveal delay-2" style="font-size: var(--body-size); color: var(--text-secondary); letter-spacing: 3px;">
+            2026-03-11
+        </p>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 2: PERSONAL INTRODUCTION
+     Left = Past (muted) / Right = Youdao Now (prominent)
+     =========================================== -->
+<section class="slide" id="slide-2">
+    <div class="bg-mesh"></div>
+    <div class="slide-number">02 / 08</div>
+    <div class="slide-content">
+        <div class="profile-split reveal">
+            <!-- LEFT: Past Experience -->
+            <div class="profile-past">
+                <div>
+                    <div class="profile-name-sm editable" data-key="s2-name">杨可 Chloe Yang</div>
+                    <div class="profile-role-sm">AI Product Manager</div>
+                </div>
+
+                <div class="stats-compact">
+                    <div class="stat-chip">
+                        <span class="stat-chip-num">7</span>
+                        <span class="stat-chip-label">年产品经验</span>
+                    </div>
+                    <div class="stat-chip-divider"></div>
+                    <div class="stat-chip">
+                        <span class="stat-chip-num">3</span>
+                        <span class="stat-chip-label">年AI产品</span>
+                    </div>
+                    <div class="stat-chip-divider"></div>
+                    <div class="stat-chip">
+                        <span class="stat-chip-num" >CUHK</span>
+                        <span class="stat-chip-label">香港中文大学EE硕士</span>
+                    </div>
+                </div>
+
+
+                <div class="company-timeline">
+                    <div class="company-item">
+                        <div class="company-dot"></div>
+                        <div>
+                            <div class="company-name">猿印（3 年） <span style="opacity:0.5; font-weight:400; font-size: var(--small-size);">猿辅导印度出海</span></div>
+                            <div class="company-desc">AI 生图出海产品 · AI 陪聊出海产品 · Meta AI 广告自动化投放平台</div>
+                        </div>
+                    </div>
+                    <div class="company-item">
+                        <div class="company-dot"></div>
+                        <div>
+                            <div class="company-name">猿辅导（2 年）</div>
+                            <div class="company-desc">直播教育产品</div>
+                        </div>
+                    </div>
+                    <div class="company-item">
+                        <div class="company-dot"></div>
+                        <div>
+                            <div class="company-name">京东（1 年）</div>
+                            <!-- <div class="company-desc"></div> -->
+                        </div>
+                    </div>
+                </div>
+
+                <p class="core-strength editable" data-key="s2-core">多次从 0→1 搭建全球化AI产品，完整的海外市场洞察与商业化探索经验。</p>
+            </div>
+
+            <!-- RIGHT: Youdao Current (Prominent) -->
+            <div class="profile-current">
+                <div class="youdao-header">
+                    <span class="youdao-title">网易有道</span>
+                    <span class="youdao-months">5 个月</span>
+                </div>
+
+                <p class="youdao-desc editable" data-key="s2-youdao">
+                    词典移动端产品主 Owner，为整体移动端的创新 AI 项目及整体产品规划负责。<br>——在一个<strong>"传统查词产品"</strong>中挖掘<strong>全新的场景、用户群体产品形态</strong>。
+                </p>
+
+                <div class="youdao-highlights">
+                    <div class="youdao-hl-item">
+                        <span class="youdao-hl-icon">&#9656;</span>
+                        <span>🌟 词典移动端：AI 超级框 — 面向学生群体，趋向于 AI 原生应用的 AI 能力升维</span>
+                    </div>
+                    <div class="youdao-hl-item">
+                        <span class="youdao-hl-icon">&#9656;</span>
+                        <span>🌟 词典全端：有道 Notebook — 面向办公群体，提供全新 AI 内容理解及生成助手</span>
+                    </div>
+                    <div class="youdao-hl-item">
+                        <span class="youdao-hl-icon">&#9656;</span>
+                        <span>🤖 团队赋能：AI 高效工作流 —— 探索全新 AI 工具助力团队效能提升</span>
+                    </div>
+                </div>
+
+                <!-- <div class="youdao-fit">
+                    <p class="editable" data-key="s2-fit"><strong>恰好在最擅长的交叉领域，做最需要的事。</strong> 教育 × AI × 0→1 × 全球化视野 —— 过去的每一段经历都在为现在蓄力。</p>
+                </div> -->
+
+                <button class="cta-reveal" id="ctaReveal">
+                    My Product Keywords
+                    <span class="cta-arrow">→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 3: AI SUPER BOX
+     =========================================== -->
+<section class="slide" id="slide-3">
+    <div class="bg-mesh"></div>
+    <div class="slide-number">03 / 08</div>
+    <div class="slide-content">
+        <div class="grid-2 wide-left">
+            <div class="col-left reveal">
+                <div class="tag" style="align-self: flex-start;">Swift · 高效且敏捷</div>
+                <h2 class="editable" data-key="s3-title">项目回顾：AI 超级框</h2>
+                <p style="color: var(--accent); font-size: var(--body-size); font-weight: 500;">从"常规工具"向"AI 原生工具"的产品定位转型</p>
+                <p class="editable" data-key="s3-desc" style="font-size: var(--small-size);">入职首个大项目，目标是实现词典首页的 AI 化与交互升维。<strong>不只是加一个对话框</strong>——而是通过超级框重塑用户的交互路径，将多模态入口整合为统一的 AI 原生体验，并为后续的 AI 能力升级做基础铺垫。</p>
+                <p class="editable" data-key="s3-scope" style="font-size: var(--small-size);"><strong>用全新超级框首页改变用户问答习惯：</strong>用户从单一的"查词翻译"转向"泛问答 / 泛理解"的使用模式，趋近 GPT 等 AI 原生应用体验习惯。</p>
+                <div class="metric-row">
+                    <div class="metric"><span class="metric-value">+8%</span><span class="metric-label">AI 问答渗透率</span></div>
+                    <div class="metric-divider"></div>
+                    <div class="metric"><span class="metric-value">+70%</span><span class="metric-label">用户问答频次</span></div>
+                       <div class="metric-divider"></div>
+                    <div class="metric"><span class="metric-value">+17.55%</span><span class="metric-label">泛问答内容比例</span></div>
+                         <div class="metric-divider"></div>
+                    <div class="metric"><span class="metric-value">+80%</span><span class="metric-label">AI 翻译渗透</span></div>
+                </div>
+                <div class="highlight-box">
+                    <p class="editable" data-key="s3-impact">快速推进并扩展超级框的原子能力生态：<br><strong>1. 学术调研</strong>--学术人群的报告内容生成<br><strong>2. AI 视频答疑</strong>--学生群体的视频内容生成<br><strong> 3. AI 相机</strong>--学生人群的高流量相机场景利用<br><strong> 4. 高级技能卡</strong>--多模态 skills/Agent 快速接入及验证<br>——面向不同用户群体与使用场景，提供更深层次的 AI 解决方案。</p>
+    
+                </div>
+            </div>
+            <div class="col-right reveal delay-2">
+                <div class="project-hero" style="display: grid; grid-template-columns: auto 1fr; gap: clamp(0.6rem, 1.2vw, 1rem); align-items: start; padding: clamp(0.8rem, 1.5vh, 1.2rem) clamp(0.8rem, 1.5vw, 1.2rem);">
+                    <div style="border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); max-height: clamp(200px, 45vh, 400px); width: clamp(100px, 14vw, 170px); flex-shrink: 0;">
+                        <img src="4.png" alt="视频答疑" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: clamp(0.3rem, 0.6vh, 0.5rem); justify-content: center;">
+                        <h3 style="font-size: clamp(0.9rem, 1.5vw, 1.15rem);">视频答疑 · 重点模块</h3>
+                        <p style="font-size: var(--small-size);" class="editable" data-key="s3-video">业内软件首家：基于图片生成视频的全新体验，实现教学辅助内容的"升维"呈现。</p>
+                        <div class="metric-row" style="margin-top: clamp(0.1rem, 0.3vh, 0.2rem);">
+                            <div class="metric"><span class="metric-value editable" data-key="s3-video-stat1" style="font-size: clamp(1.2rem, 2.5vw, 2rem);">70%</span><span class="metric-label">生成成功率</span></div>
+                            <div class="metric-divider"></div>
+                            <div class="metric"><span class="metric-value editable" data-key="s3-video-stat2" style="font-size: clamp(1.2rem, 2.5vw, 2rem);">+XX%</span><span class="metric-label">核心转化率提升</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 4: NOTEBOOK
+     =========================================== -->
+<section class="slide" id="slide-4">
+    <div class="bg-mesh"></div>
+    <div class="bg-grid"></div>
+    <div class="slide-number">04 / 08</div>
+    <div class="slide-content">
+        <div class="reveal" style="max-width: 1300px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1fr clamp(180px, 28vw, 360px); gap: clamp(1rem, 2.5vw, 2rem); align-items: center;">
+            <div>
+                <div style="display: flex; align-items: center; gap: clamp(0.6rem, 1.2vw, 1rem); flex-wrap: wrap; margin-bottom: clamp(0.3rem, 0.6vh, 0.5rem);">
+                    <div class="tag">Swift · 高效且敏捷</div>
+                    <!-- <div class="tag">Sensitive · 敏锐捕捉</div> -->
+                    <span style="font-size: var(--small-size); color: var(--text-secondary); margin-left: auto; font-weight: 600; letter-spacing: 1px;">职责：Notebook 整体产品负责人</span>
+                </div>
+                <h2 class="editable" data-key="s4-title" style="margin-bottom: clamp(0.2rem, 0.4vh, 0.3rem);">项目回顾：有道 Notebook</h2>
+                <p style="color: var(--accent); font-size: var(--body-size); font-weight: 500; margin-bottom: clamp(0.4rem, 1vh, 0.8rem);">从"碎片查词"到"知识资产" — 词典从工具向平台跨越的关键一步</p>
+                <div class="highlight-box">
+                    <p class="editable" data-key="s4-significance" style="font-size: var(--small-size);">Notebook 的意义不仅是一个新工具——它将用户过去<strong>"碎片的、一次性"</strong>的查词行为，转化为<strong>"结构化的、可持续积累"</strong>的知识资产，把词典从一个'阅后即焚'的短频流量工具，变成一个'高粘性'的私有知识资产平台。</p>
+                </div>
+            </div>
+            <div style="border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 8px 30px rgba(0,0,0,0.3); cursor: pointer;" onclick="openGallery(3)">
+                <img src="5.png" alt="Notebook 产品界面" style="width: 100%; display: block;">
+            </div>
+        </div>
+        <div class="reveal delay-1" style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(0.6rem, 1.5vw, 1.2rem); max-width: 1300px; margin: 0 auto; width: 100%; align-items: stretch;">
+            <!-- Highlight 1: 流程进化 -->
+            <div class="sop-card" style="gap: clamp(0.4rem, 0.8vh, 0.7rem);">
+                <div class="sop-icon">&#9889;</div>
+                <h3>流程进化：首个"AI 驱动型"产研闭环</h3>
+                <ul>
+                    <li class="editable" data-key="s4-hl1-mvp"><strong>2 天定义 MVP</strong> — 摒弃传统长周期调研评审，利用 AI 工具快速产出可交互 Demo</li>
+                    <!-- <li class="editable" data-key="s4-hl1-align"><strong>产研共识加速</strong> — 通过 AI 直观呈现生成效果，取代枯燥文档，实现产品定义→能力对齐→研发介入的高效闭环</li> -->
+                    <li class="editable" data-key="s4-hl1-sop"><strong>效能底座</strong> — 作为团队首个全 AI 流程跑通的范本，为后续词典内部 AI 提效提供可复制的 SOP</li>
+                </ul>
+            </div>
+            <!-- Highlight 2: 差异化设计 -->
+            <div class="sop-card" style="gap: clamp(0.4rem, 0.8vh, 0.7rem);">
+                <div class="sop-icon">&#128300;</div>
+                <h3>产品亮点：用户习惯及词典特色融入</h3>
+                <ul>
+                    <li class="editable" data-key="s4-hl2-reject"><strong>拒绝盲从</strong> — 虽参考 NotebookLM，但核心逻辑立足于有道词典的办公/学习人群，重构更符合国内用户习惯的交互流</li>
+                    <li class="editable" data-key="s4-hl2-atom"><strong>原子能力迁移</strong> — 将 NotebookLM 的聚合能力与有道深厚的<strong>词库/术语库/学术资源</strong>深度缝合，打造差异化竞争点</li>
+                </ul>
+            </div>
+            <!-- Highlight 3: 质量护城河 -->
+            <div class="sop-card" style="gap: clamp(0.4rem, 0.8vh, 0.7rem);">
+                <div class="sop-icon">&#128737;</div>
+                <h3>生成质量为先：内容生成产品的底线思维</h3>
+                <ul>
+                    <li class="editable" data-key="s4-hl3-quality"><strong>共建评测体系</strong> — 联合评测团队，着重在高难度评测集建立、高评测标准定义</li>
+                    <li class="editable" data-key="s4-hl3-version"><strong>版本规划</strong> — 对于复杂产品的小版本迭代规划，小步快跑、敏捷上线</li>
+                </ul>
+            </div>
+            <!-- Highlight 4: AI Agent 长期演进 -->
+            <div class="sop-card" style="gap: clamp(0.4rem, 0.8vh, 0.7rem); border-color: rgba(245,158,11,0.15);">
+                <div class="sop-icon">&#129302;</div>
+                <h3 style="color: var(--warm);">长期演进：从工具到 AI Agent</h3>
+                <ul>
+                    <li class="editable" data-key="s4-hl4-vision"><strong>不止于复刻</strong> — 长远目标不是做一个一模一样的 NotebookLM，而是在迭代过程中探索出一套真正对用户友好、解决真实痛点的 Agent 形态</li>
+                    <li class="editable" data-key="s4-hl4-agent"><strong>有道特色 Agent</strong> — 结合词典积累的语言理解能力与用户场景，打造有自身差异化壁垒的 AI 产品，而非功能层面的简单追赶</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 5: SENSITIVE — AI 效能革命
+     =========================================== -->
+<section class="slide" id="slide-5">
+    <div class="bg-mesh"></div>
+    <div class="slide-number">05 / 08</div>
+    <div class="slide-content" style="gap: 0;">
+        <!-- Header -->
+        <div class="reveal" style="max-width: 1300px; margin: 0 auto clamp(0.6rem, 1.5vh, 1rem); width: 100%; display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: clamp(0.3rem, 0.8vw, 0.5rem);">
+            <div>
+                <div class="tag" style="align-self: flex-start; margin-bottom: clamp(0.2rem, 0.5vh, 0.4rem);">Sensitive · 敏锐驱动</div>
+                <h2 class="editable" data-key="s5-title"> AI 团队赋能：从个人提效到组织提效</h2>
+            </div>
+            <p style="font-size: var(--small-size); color: var(--text-secondary); max-width: 420px; text-align: right;" class="editable" data-key="s5-intro">通过 AI 工具重构产研链路，<br>实现从"个人提效"到"组织赋能"的转变。</p>
+        </div>
+
+        <!-- 3-tier pipeline -->
+        <div class="reveal delay-1" style="max-width: 1300px; margin: 0 auto; width: 100%; display: flex; flex-direction: column; gap: clamp(0.5rem, 1.2vh, 0.9rem);">
+
+            <!-- Tier 1: 决策层 -->
+            <div style="display: grid; grid-template-columns: clamp(100px, 12vw, 160px) 1fr; gap: 0; border-radius: 10px; overflow: hidden; background: var(--bg-card); border: 1px solid rgba(255,255,255,0.06);">
+                <div style="background: linear-gradient(135deg, rgba(0,212,170,0.15) 0%, rgba(0,212,170,0.05) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.4rem, 0.8vw, 0.6rem); border-right: 2px solid var(--accent); text-align: center; gap: clamp(0.15rem, 0.3vh, 0.25rem);">
+                    <span style="font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; color: var(--accent); line-height: 1;">01</span>
+                    <span style="font-family: var(--font-display); font-size: clamp(0.75rem, 1.2vw, 0.95rem); font-weight: 700; color: var(--text-primary); letter-spacing: 1px;">决策层</span>
+                    <span style="font-size: clamp(0.6rem, 0.85vw, 0.72rem); color: var(--text-secondary); letter-spacing: 0.5px;">工具集约化</span>
+                </div>
+                <div style="padding: clamp(0.6rem, 1.2vh, 1rem) clamp(1rem, 2vw, 1.8rem); display: flex; flex-direction: column; gap: clamp(0.4rem, 0.8vh, 0.6rem);">
+                    <!-- Text row -->
+                    <div style="display: flex; gap: clamp(1rem, 2.5vw, 2rem); align-items: center; flex-wrap: wrap;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.1rem, 0.2vh, 0.15rem);">自建场景化 Skills</h3>
+                            <p class="editable" data-key="s5-t1-skills" style="font-size: var(--small-size);">独立搭建<strong>用户反馈、词典数据、视频日志分析</strong>等 AI 助手，将琐碎的人工分析转化为秒级自动化响应。</p>
+                        </div>
+                        <div style="width: 1px; height: clamp(24px, 3vh, 36px); background: rgba(255,255,255,0.08); flex-shrink: 0;"></div>
+                        <div style="flex: 1; min-width: 200px;">
+                            <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.1rem, 0.2vh, 0.15rem);">AI 工具团队对齐</h3>
+                            <p class="editable" data-key="s5-t1-team" style="font-size: var(--small-size);">推广 Codex、Lovable、Replit 等工具，带动产品团队从"手动处理"转向<strong>"AI 手搓"</strong>。</p>
+                        </div>
+                    </div>
+                    <!-- Image gallery -->
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(0.4rem, 0.8vw, 0.6rem);">
+                        <div style="border-radius: 6px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); position: relative; cursor: pointer;" onclick="openGallery(0)">
+                            <img src="1.png" alt="用户反馈分析" style="width: 100%; height: clamp(90px, 16vh, 160px); object-fit: cover; object-position: top; display: block;">
+                            <span style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.75)); color: var(--text-secondary); font-size: clamp(0.55rem, 0.75vw, 0.65rem); padding: clamp(0.15rem, 0.3vh, 0.25rem) clamp(0.3rem, 0.6vw, 0.5rem); letter-spacing: 0.5px;">用户反馈分析</span>
+                        </div>
+                        <div style="border-radius: 6px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); position: relative; cursor: pointer;" onclick="openGallery(1)">
+                            <img src="2.png" alt="数据趋势面板" style="width: 100%; height: clamp(90px, 16vh, 160px); object-fit: cover; object-position: top; display: block;">
+                            <span style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.75)); color: var(--text-secondary); font-size: clamp(0.55rem, 0.75vw, 0.65rem); padding: clamp(0.15rem, 0.3vh, 0.25rem) clamp(0.3rem, 0.6vw, 0.5rem); letter-spacing: 0.5px;">数据趋势监控</span>
+                        </div>
+                        <div style="border-radius: 6px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); position: relative; cursor: pointer;" onclick="openGallery(2)">
+                            <img src="3.png" alt="视频日志分析" style="width: 100%; height: clamp(90px, 16vh, 160px); object-fit: cover; object-position: top; display: block;">
+                            <span style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.75)); color: var(--text-secondary); font-size: clamp(0.55rem, 0.75vw, 0.65rem); padding: clamp(0.15rem, 0.3vh, 0.25rem) clamp(0.3rem, 0.6vw, 0.5rem); letter-spacing: 0.5px;">视频日志分析</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tier 2: 交付层 -->
+            <div style="display: grid; grid-template-columns: clamp(100px, 12vw, 160px) 1fr; gap: 0; border-radius: 10px; overflow: hidden; background: var(--bg-card); border: 1px solid rgba(255,255,255,0.06);">
+                <div style="background: linear-gradient(135deg, rgba(94,234,212,0.12) 0%, rgba(94,234,212,0.04) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.4rem, 0.8vw, 0.6rem); border-right: 2px solid var(--accent-secondary); text-align: center; gap: clamp(0.15rem, 0.3vh, 0.25rem);">
+                    <span style="font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; color: var(--accent-secondary); line-height: 1;">02</span>
+                    <span style="font-family: var(--font-display); font-size: clamp(0.75rem, 1.2vw, 0.95rem); font-weight: 700; color: var(--text-primary); letter-spacing: 1px;">交付层</span>
+                    <span style="font-size: clamp(0.6rem, 0.85vw, 0.72rem); color: var(--text-secondary); letter-spacing: 0.5px;">路径极简化</span>
+                </div>
+                <div style="padding: clamp(0.8rem, 1.5vh, 1.2rem) clamp(1rem, 2vw, 1.8rem); display: flex; gap: clamp(1rem, 2.5vw, 2rem); align-items: center; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 220px;">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">打破产研边界</h3>
+                        <p class="editable" data-key="s5-t2-boundary" style="font-size: var(--small-size);">提前了解研发技术栈挑选合适 AI 产品，实现产品端<strong>直接输出 Demo 代码</strong>并直接迁移至开发环境。</p>
+                    </div>
+                    <div style="width: 1px; height: clamp(28px, 4vh, 45px); background: rgba(255,255,255,0.08); flex-shrink: 0;"></div>
+                    <div style="flex: 1; min-width: 220px;">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">量化提效结果</h3>
+                        <p class="editable" data-key="s5-t2-result" style="font-size: var(--small-size);">在明星 CPS 礼盒皮肤项目<strong>节省前端开发 5 人天</strong>。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tier 3: 探索层 -->
+            <div style="display: grid; grid-template-columns: clamp(100px, 12vw, 160px) 1fr; gap: 0; border-radius: 10px; overflow: hidden; background: var(--bg-card); border: 1px solid rgba(245,158,11,0.15);">
+                <div style="background: linear-gradient(135deg, rgba(245,158,11,0.12) 0%, rgba(245,158,11,0.04) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.4rem, 0.8vw, 0.6rem); border-right: 2px solid var(--warm); text-align: center; gap: clamp(0.15rem, 0.3vh, 0.25rem);">
+                    <span style="font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; color: var(--warm); line-height: 1;">03</span>
+                    <span style="font-family: var(--font-display); font-size: clamp(0.75rem, 1.2vw, 0.95rem); font-weight: 700; color: var(--text-primary); letter-spacing: 1px;">探索层</span>
+                    <span style="font-size: clamp(0.6rem, 0.85vw, 0.72rem); color: var(--text-secondary); letter-spacing: 0.5px;">流程原生化</span>
+                </div>
+                <div style="padding: clamp(0.8rem, 1.5vh, 1.2rem) clamp(1rem, 2vw, 1.8rem); display: flex; gap: clamp(1rem, 2.5vw, 2rem); align-items: center; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 220px;">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); color: var(--warm); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">深水区探索</h3>
+                        <p class="editable" data-key="s5-t3-deep" style="font-size: var(--small-size);">正在推进"产品逻辑 + 存量设计稿 → 生产级代码"的更深层次流程实验，定义<strong>"设计即代码"</strong>新范式。</p>
+                    </div>
+                    <div style="width: 1px; height: clamp(28px, 4vh, 45px); background: rgba(255,255,255,0.08); flex-shrink: 0;"></div>
+                    <div style="flex: 1; min-width: 220px;">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); color: var(--warm); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">愿景目标</h3>
+                        <p class="editable" data-key="s5-t3-vision" style="font-size: var(--small-size);">构建一套 AI 时代下的敏捷开发 SOP，让产品经理具备<strong>直接驱动技术落地</strong>的能力。</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 6: 个人复盘
+     =========================================== -->
+<section class="slide" id="slide-6">
+    <div class="bg-mesh"></div>
+    <div class="bg-grid"></div>
+    <div class="slide-number">06 / 08</div>
+    <div class="slide-content" style="align-items: center;">
+        <div class="reveal" style="max-width: 1000px; width: 100%; text-align: center; margin-bottom: clamp(0.8rem, 2vh, 1.5rem);">
+            <div class="tag" style="margin-bottom: clamp(0.3rem, 0.6vh, 0.5rem);">Reflection</div>
+            <h2 class="editable" data-key="s6r-title">个人工作复盘</h2>
+        </div>
+
+        <div class="reveal delay-1" style="max-width: 1100px; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 2.5vw, 2rem); align-items: stretch;">
+            <!-- 核心收获 -->
+            <div style="background: var(--bg-card); border: 1px solid rgba(0,212,170,0.15); border-radius: 12px; padding: clamp(1.2rem, 2.5vh, 2rem) clamp(1.2rem, 2.5vw, 2rem); display: flex; flex-direction: column; gap: clamp(0.6rem, 1.2vh, 1rem); position: relative; overflow: hidden;">
+                <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent);"></div>
+                <div style="display: flex; align-items: center; gap: clamp(0.4rem, 0.8vw, 0.6rem);">
+                    <span style="font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: var(--accent); line-height: 1; opacity: 0.2;">01</span>
+                    <div>
+                        <h3 style="font-size: var(--h3-size);">核心收获</h3>
+                        <span style="font-size: clamp(0.6rem, 0.85vw, 0.72rem); color: var(--text-secondary); letter-spacing: 1px; text-transform: uppercase;">Key Takeaways</span>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: clamp(0.6rem, 1.2vh, 1rem);">
+                    <div style="background: rgba(0,212,170,0.06); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.8rem, 1.5vw, 1.2rem);">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">极致打磨</h3>
+                        <p class="editable" data-key="s6r-polish" style="font-size: var(--small-size);">在 <strong style="color: var(--accent);">400 万 DAU</strong> 的量级下，建立起对 Boundary Cases 的敬畏心，实现在高频场景中 AI 创新与系统稳定性的极致平衡。</p>
+                    </div>
+                    <div style="background: rgba(0,212,170,0.06); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.8rem, 1.5vw, 1.2rem);">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">市场资源整合</h3>
+                        <p class="editable" data-key="s6r-market" style="font-size: var(--small-size);">领悟国内市场环境，意识到 AI 产品竞争不仅是功能竞争，更是<strong>硬核推广节奏与资源整合</strong>的深度对齐。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 持续改进 -->
+            <div style="background: var(--bg-card); border: 1px solid rgba(245,158,11,0.15); border-radius: 12px; padding: clamp(1.2rem, 2.5vh, 2rem) clamp(1.2rem, 2.5vw, 2rem); display: flex; flex-direction: column; gap: clamp(0.6rem, 1.2vh, 1rem); position: relative; overflow: hidden;">
+                <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--warm);"></div>
+                <div style="display: flex; align-items: center; gap: clamp(0.4rem, 0.8vw, 0.6rem);">
+                    <span style="font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: var(--warm); line-height: 1; opacity: 0.2;">02</span>
+                    <div>
+                        <h3 style="font-size: var(--h3-size); color: var(--warm);">持续改进</h3>
+                        <span style="font-size: clamp(0.6rem, 0.85vw, 0.72rem); color: var(--text-secondary); letter-spacing: 1px; text-transform: uppercase;">Areas to Improve</span>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: clamp(0.6rem, 1.2vh, 1rem);">
+                    <div style="background: rgba(245,158,11,0.06); border-left: 3px solid var(--warm); border-radius: 0 8px 8px 0; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.8rem, 1.5vw, 1.2rem);">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); color: var(--warm); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">市场敏锐度</h3>
+                        <p class="editable" data-key="s6r-mkt" style="font-size: var(--small-size);">在配合打造 AI 爆款功能、提升产品<strong>"出圈"属性</strong>的营销协同上，仍需进一步进阶。</p>
+                    </div>
+                    <div style="background: rgba(245,158,11,0.06); border-left: 3px solid var(--warm); border-radius: 0 8px 8px 0; padding: clamp(0.6rem, 1.2vh, 1rem) clamp(0.8rem, 1.5vw, 1.2rem);">
+                        <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); color: var(--warm); margin-bottom: clamp(0.15rem, 0.3vh, 0.25rem);">前置规划力</h3>
+                        <p class="editable" data-key="s6r-plan" style="font-size: var(--small-size);">需要更加<strong>前置且长远</strong>的产品规划能力，从被动响应需求走向主动定义产品路线。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 7: SUMMARY
+     =========================================== -->
+<section class="slide" id="slide-7">
+    <div class="bg-mesh"></div>
+    <div class="slide-number">07 / 08</div>
+    <div class="slide-content" style="max-width: 1300px; margin: 0 auto; width: 100%;">
+        <h2 class="reveal editable" data-key="s6-title" style="margin-bottom: clamp(0.8rem, 2vh, 1.5rem);">回顾与展望</h2>
+        <div class="grid-3 reveal delay-1">
+            <div class="project-hero">
+                <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.3rem, 0.6vh, 0.5rem);">Sharp 回顾</h3>
+                <p class="editable" data-key="s6-sharp" style="font-size: var(--small-size);">AI 超级框完成了词典从"工具"到"平台"的关键一跃。渗透率 +8%、交互 +70% 证明了"化繁为简"的产品逻辑。下一步：持续深耕原子能力，强化场景覆盖。</p>
+            </div>
+            <div class="project-hero">
+                <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.3rem, 0.6vh, 0.5rem);">Swift 回顾</h3>
+                <p class="editable" data-key="s6-swift" style="font-size: var(--small-size);">Notebook 验证了"AI 提效流"的极限速度，2 天出 Demo 成为组内标杆。下一步：公测数据闭环，验证办公人群的留存与内容质量壁垒。</p>
+            </div>
+            <div class="project-hero">
+                <h3 style="font-size: clamp(0.85rem, 1.3vw, 1.05rem); margin-bottom: clamp(0.3rem, 0.6vh, 0.5rem);">Sensitive 回顾</h3>
+                <p class="editable" data-key="s6-sensitive" style="font-size: var(--small-size);">将个人对 AI 行业的高敏感度转化为团队级能力——SOP、内部工具、产品即代码。下一步：持续探索前沿能力在词典生态的落地可能。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 8: CLOSING
+     =========================================== -->
+<section class="slide" id="slide-8">
+    <div class="bg-mesh"></div>
+    <div class="slide-number">08 / 08</div>
+    <div class="slide-content" style="align-items: center; text-align: center;">
+        <div class="reveal">
+            <div class="closing-accent"></div>
+            <h1 class="editable" data-key="s7-title" style="font-size: var(--h2-size);">谢谢</h1>
+            <h2 class="editable" data-key="s7-sub" style="font-weight: 400; color: var(--text-secondary); margin-top: clamp(0.3rem, 1vh, 0.5rem);">Q & A</h2>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     GALLERY LIGHTBOX OVERLAY
+     =========================================== -->
+<div class="gallery-overlay" id="galleryOverlay">
+    <div class="gallery-backdrop" id="galleryBackdrop"></div>
+    <button class="gallery-close" id="galleryClose">&#10005;</button>
+    <div class="gallery-stage">
+        <div class="gallery-frame">
+            <button class="gallery-nav prev" onclick="galleryNav(-1)">&#8249;</button>
+            <button class="gallery-nav next" onclick="galleryNav(1)">&#8250;</button>
+            <div class="gallery-frame-label">
+                <span class="gallery-frame-title" id="galleryTitle">用户反馈分析</span>
+                <span class="gallery-frame-counter" id="galleryCounter">01 / 03</span>
+            </div>
+            <img id="galleryMainImg" src="1.png" alt="用户反馈分析">
+        </div>
+        <div class="gallery-thumbs">
+            <div class="gallery-thumb active" onclick="openGallery(0)">
+                <img src="1.png" alt="用户反馈分析">
+            </div>
+            <div class="gallery-thumb" onclick="openGallery(1)">
+                <img src="2.png" alt="数据趋势监控">
+            </div>
+            <div class="gallery-thumb" onclick="openGallery(2)">
+                <img src="3.png" alt="视频日志分析">
+            </div>
+            <div class="gallery-thumb" onclick="openGallery(3)">
+                <img src="5.png" alt="Notebook 产品界面">
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+/* ===========================================
+   SLIDE CONTROLLER
+   =========================================== */
+class SlidePresentation {
+    constructor() {
+        this.slides = document.querySelectorAll('.slide');
+        this.navDots = document.getElementById('navDots');
+        this.currentSlide = 0;
+        this.init();
+    }
+    init() {
+        this.slides.forEach((_, i) => {
+            const dot = document.createElement('div');
+            dot.className = `dot${i === 0 ? ' active' : ''}`;
+            dot.onclick = () => this.scrollToSlide(i);
+            this.navDots.appendChild(dot);
+        });
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    const idx = Array.from(this.slides).indexOf(entry.target);
+                    if (idx !== -1) {
+                        document.querySelectorAll('.dot').forEach(d => d.classList.remove('active'));
+                        document.querySelectorAll('.dot')[idx]?.classList.add('active');
+                        this.currentSlide = idx;
+                    }
+                }
+            });
+        }, { threshold: 0.5 });
+        this.slides.forEach(slide => observer.observe(slide));
+        document.addEventListener('keydown', (e) => {
+            if (document.body.classList.contains('editing')) return;
+            if (document.getElementById('keywordOverlay').classList.contains('open')) return;
+            if (['ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); this.scrollToSlide(this.currentSlide + 1); }
+            else if (['ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); this.scrollToSlide(this.currentSlide - 1); }
+        });
+        let touchStartY = 0;
+        document.addEventListener('touchstart', (e) => { touchStartY = e.touches[0].clientY; }, { passive: true });
+        document.addEventListener('touchend', (e) => {
+            const diff = touchStartY - e.changedTouches[0].clientY;
+            if (Math.abs(diff) > 50) { diff > 0 ? this.scrollToSlide(this.currentSlide + 1) : this.scrollToSlide(this.currentSlide - 1); }
+        }, { passive: true });
+    }
+    scrollToSlide(index) {
+        if (index < 0 || index >= this.slides.length) return;
+        this.slides[index].scrollIntoView({ behavior: 'smooth' });
+    }
+}
+
+/* ===========================================
+   KEYWORD OVERLAY
+   =========================================== */
+const overlay = document.getElementById('keywordOverlay');
+const backdrop = document.getElementById('keywordBackdrop');
+const closeBtn = document.getElementById('keywordClose');
+const ctaBtn = document.getElementById('ctaReveal');
+
+function openKeywords() { overlay.classList.add('open'); }
+function closeKeywords() {
+    overlay.querySelectorAll('.keyword-card').forEach(c => c.classList.remove('active'));
+    overlay.classList.remove('open');
+}
+
+ctaBtn.addEventListener('click', openKeywords);
+backdrop.addEventListener('click', closeKeywords);
+closeBtn.addEventListener('click', closeKeywords);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && overlay.classList.contains('open')) closeKeywords(); });
+
+function toggleKeyword(el) {
+    el.classList.toggle('active');
+}
+
+/* ===========================================
+   EDITOR
+   =========================================== */
+class Editor {
+    constructor() {
+        this.isActive = false;
+        this.toggleBtn = document.getElementById('editToggle');
+        this.hotzone = document.querySelector('.edit-hotzone');
+        this.indicator = document.getElementById('saveIndicator');
+        this.init(); this.loadContent();
+    }
+    init() {
+        let hideTimeout = null;
+        const show = () => { clearTimeout(hideTimeout); this.toggleBtn.classList.add('show'); };
+        const hide = () => { hideTimeout = setTimeout(() => { if (!this.isActive) this.toggleBtn.classList.remove('show'); }, 400); };
+        this.hotzone.addEventListener('mouseenter', show);
+        this.hotzone.addEventListener('mouseleave', hide);
+        this.toggleBtn.addEventListener('mouseenter', show);
+        this.toggleBtn.addEventListener('mouseleave', hide);
+        this.toggleBtn.addEventListener('click', () => this.toggleEditMode());
+        this.hotzone.addEventListener('click', () => this.toggleEditMode());
+        document.addEventListener('keydown', (e) => {
+            if ((e.key === 'e' || e.key === 'E') && !e.target.getAttribute('contenteditable') && !this.isActive) this.toggleEditMode();
+            if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); this.saveContent(); }
+        });
+        document.querySelectorAll('.editable').forEach(el => { el.addEventListener('blur', () => this.saveContent()); });
+    }
+    toggleEditMode() {
+        this.isActive = !this.isActive;
+        document.body.classList.toggle('editing', this.isActive);
+        document.querySelectorAll('.editable').forEach(el => { el.contentEditable = this.isActive; });
+        this.toggleBtn.innerHTML = this.isActive ? '💾' : '✎';
+        this.toggleBtn.classList.toggle('active', this.isActive);
+        if (!this.isActive) this.saveContent();
+    }
+    saveContent() {
+        const data = {};
+        document.querySelectorAll('.editable').forEach(el => { const key = el.getAttribute('data-key'); if (key) data[key] = el.innerHTML; });
+        localStorage.setItem('presentation-content-v5', JSON.stringify(data));
+        this.indicator.style.opacity = '1';
+        setTimeout(() => this.indicator.style.opacity = '0', 1000);
+    }
+    loadContent() {
+        const data = JSON.parse(localStorage.getItem('presentation-content-v5'));
+        if (data) { document.querySelectorAll('.editable').forEach(el => { const key = el.getAttribute('data-key'); if (data[key]) el.innerHTML = data[key]; }); }
+    }
+}
+
+new SlidePresentation();
+new Editor();
+
+/* ===========================================
+   GALLERY LIGHTBOX
+   =========================================== */
+const galleryItems = [
+    { src: '1.png', title: '用户反馈分析' },
+    { src: '2.png', title: '数据趋势监控' },
+    { src: '3.png', title: '视频日志分析' },
+    { src: '5.png', title: 'Notebook 产品界面' }
+];
+
+let galleryIndex = 0;
+const galleryEl = document.getElementById('galleryOverlay');
+
+function openGallery(index) {
+    galleryIndex = index;
+    renderGallery();
+    galleryEl.classList.add('open');
+}
+
+function closeGallery() {
+    galleryEl.classList.remove('open');
+}
+
+function galleryNav(dir) {
+    galleryIndex = (galleryIndex + dir + galleryItems.length) % galleryItems.length;
+    renderGallery();
+}
+
+function renderGallery() {
+    const item = galleryItems[galleryIndex];
+    document.getElementById('galleryMainImg').src = item.src;
+    document.getElementById('galleryMainImg').alt = item.title;
+    document.getElementById('galleryTitle').textContent = item.title;
+    document.getElementById('galleryCounter').textContent = String(galleryIndex + 1).padStart(2, '0') + ' / ' + String(galleryItems.length).padStart(2, '0');
+    document.querySelectorAll('.gallery-thumb').forEach((t, i) => {
+        t.classList.toggle('active', i === galleryIndex);
+    });
+}
+
+document.getElementById('galleryBackdrop').addEventListener('click', closeGallery);
+document.getElementById('galleryClose').addEventListener('click', closeGallery);
+document.addEventListener('keydown', (e) => {
+    if (!galleryEl.classList.contains('open')) return;
+    if (e.key === 'Escape') closeGallery();
+    if (e.key === 'ArrowLeft') galleryNav(-1);
+    if (e.key === 'ArrowRight') galleryNav(1);
+});
+</script>
+</body>
+</html>
