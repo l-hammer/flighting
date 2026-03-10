@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(vercel --yes --prod:*)",
+      "Bash(npx --version:*)",
+      "Bash(vercel login:*)",
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "Bash(open \"/Users/admin/Desktop/PPT Skill/fighting/转正述职答辩-杨可.pdf\")"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "figma"
+  ]
+}
